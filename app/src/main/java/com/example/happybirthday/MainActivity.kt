@@ -47,7 +47,7 @@ fun GreetingText(modifier: Modifier = Modifier, greeting: String) {
 
 
 @Composable
-fun GreetingImage(message: String, from: String, modifier: Modifier) {
+fun GreetingImage(modifier: Modifier) {
     val image = painterResource(R.drawable.detective_conan_sticker)
     Image(
         painter = image,
@@ -68,7 +68,10 @@ fun HappyBirthdayCardPreview() {
             modifier = Modifier.fillMaxSize(),
             color = MaterialTheme.colorScheme.background
         ) {
-            GreetingImage(message = "Happy birthday to myself", from = "Maissen Belgacem", modifier = Modifier)
+
+
+
+            GreetingImage(modifier = Modifier)
         }
 
     }
