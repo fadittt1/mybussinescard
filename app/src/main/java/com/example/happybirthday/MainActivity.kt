@@ -49,16 +49,11 @@ fun GreetingText(modifier: Modifier = Modifier, greeting: String) {
 @Composable
 fun GreetingImage(message: String, from: String, modifier: Modifier) {
     val image = painterResource(R.drawable.detective_conan_sticker)
-
-    Box (modifier = modifier.fillMaxSize()) {
-        Image(
-            painter = image,
-            contentDescription = null,
-            contentScale = ContentScale.FillWidth
-        )
-
-        GreetingText(modifier = Modifier.padding(8.dp), greeting = "Hello from Maissen Devops")
-    }
+    Image(
+        painter = image,
+        contentDescription = null,
+        contentScale = ContentScale.FillWidth
+    )
 }
 
 
