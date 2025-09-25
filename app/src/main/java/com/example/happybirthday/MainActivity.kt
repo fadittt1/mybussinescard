@@ -103,8 +103,13 @@ fun HappyBirthdayCardPreview() {
                     )
                 }
 
+
                 // description container
-                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+
                     // phone
                     Text(
                         text = "+216 12345678",
