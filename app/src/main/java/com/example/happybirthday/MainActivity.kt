@@ -40,6 +40,12 @@ fun GreetingText(modifier: Modifier = Modifier, greeting: String) {
 }
 
 
+@Composable
+fun GreetingImage(message: String, from: String, modifier: Modifier) {
+
+}
+
+
 @Preview(showBackground = true)
 @Composable
 fun HappyBirthdayCardPreview() {
