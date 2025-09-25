@@ -1,5 +1,6 @@
 package com.example.happybirthday
 
+import android.graphics.Paint
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -8,6 +9,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
@@ -76,44 +78,52 @@ fun HappyBirthdayCardPreview() {
         ) {
 
             Column (
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                GreetingImage(modifier = Modifier)
-                Text(
-                    text = "Maissen Belgacem",
-                    fontSize = 15.sp,
-                    lineHeight = 60.sp,
-                    textAlign = TextAlign.Center
-                )
-                Text(
-                    text = "DevOps & Cloud extraordinate",
-                    fontSize = 10.sp,
-                    lineHeight = 60.sp,
-                    textAlign = TextAlign.Center
-                )
-            }
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier.fillMaxHeight(),
+                // verticalArrangement = Alignment.Center
+            )
+            {
+                Column (
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    modifier = Modifier.padding(bottom = 50.dp)
+                ) {
+                    GreetingImage(modifier = Modifier)
+                    Text(
+                        text = "Maissen Belgacem",
+                        fontSize = 15.sp,
+                        lineHeight = 60.sp,
+                        textAlign = TextAlign.Center
+                    )
+                    Text(
+                        text = "DevOps & Cloud extraordinate",
+                        fontSize = 10.sp,
+                        lineHeight = 60.sp,
+                        textAlign = TextAlign.Center
+                    )
+                }
 
-            Column (
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                Text(
-                    text = "+216 12345678",
-                    fontSize = 50.sp,
-                    lineHeight = 60.sp,
-                    textAlign = TextAlign.Center
-                )
-                Text(
-                    text = "@AndroidDev",
-                    fontSize = 50.sp,
-                    lineHeight = 60.sp,
-                    textAlign = TextAlign.Center
-                )
-                Text(
-                    text = "maissen.developer500@gmail.com",
-                    fontSize = 50.sp,
-                    lineHeight = 60.sp,
-                    textAlign = TextAlign.Center
-                )
+                Column (
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    Text(
+                        text = "+216 12345678",
+                        fontSize = 50.sp,
+                        lineHeight = 60.sp,
+                        textAlign = TextAlign.Center
+                    )
+                    Text(
+                        text = "@AndroidDev",
+                        fontSize = 50.sp,
+                        lineHeight = 60.sp,
+                        textAlign = TextAlign.Center
+                    )
+                    Text(
+                        text = "maissen.developer500@gmail.com",
+                        fontSize = 50.sp,
+                        lineHeight = 60.sp,
+                        textAlign = TextAlign.Center
+                    )
+                }
             }
         }
 
