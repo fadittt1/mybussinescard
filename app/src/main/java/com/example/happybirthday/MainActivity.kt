@@ -67,7 +67,7 @@ fun GreetingImage(modifier: Modifier) {
         painter = image,
         contentDescription = null,
         contentScale = ContentScale.FillWidth,
-        modifier = modifier.padding(bottom = 50.dp)
+        modifier = modifier.padding(bottom = 10.dp)
     )
 }
 
