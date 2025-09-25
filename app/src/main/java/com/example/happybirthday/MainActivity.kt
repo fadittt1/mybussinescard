@@ -76,12 +76,40 @@ fun HappyBirthdayCardPreview() {
         ) {
 
             Column (
-                verticalArrangement = Arrangement.Center,
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 GreetingImage(modifier = Modifier)
                 Text(
-                    text = "The detective Conan",
+                    text = "Maissen Belgacem",
+                    fontSize = 15.sp,
+                    lineHeight = 60.sp,
+                    textAlign = TextAlign.Center
+                )
+                Text(
+                    text = "DevOps & Cloud extraordinate",
+                    fontSize = 10.sp,
+                    lineHeight = 60.sp,
+                    textAlign = TextAlign.Center
+                )
+            }
+
+            Column (
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Text(
+                    text = "+216 12345678",
+                    fontSize = 50.sp,
+                    lineHeight = 60.sp,
+                    textAlign = TextAlign.Center
+                )
+                Text(
+                    text = "@AndroidDev",
+                    fontSize = 50.sp,
+                    lineHeight = 60.sp,
+                    textAlign = TextAlign.Center
+                )
+                Text(
+                    text = "maissen.developer500@gmail.com",
                     fontSize = 50.sp,
                     lineHeight = 60.sp,
                     textAlign = TextAlign.Center
