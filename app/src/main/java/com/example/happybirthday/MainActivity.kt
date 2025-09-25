@@ -5,7 +5,9 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -13,6 +15,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
 import com.example.happybirthday.ui.theme.HappyBirthdayTheme
 
 class MainActivity : ComponentActivity() {
@@ -43,13 +46,17 @@ fun GreetingText(modifier: Modifier = Modifier, greeting: String) {
 
 
 @Composable
-fun GreetingImage(message: String, from: String) {
+fun GreetingImage(message: String, from: String, modifier: Modifier) {
     val image = painterResource(R.drawable.detective_conan_sticker)
 
-    Image(
-        painter = image,
-        contentDescription = null
-    )
+    Box (modifier = modifier) {
+        Image(
+            painter = image,
+            contentDescription = null
+        )
+
+        GreetingText(modifier = Modifier.padding(8.dp), greeting = "Hello from Maissen Devops")
+    }
 }
 
 
@@ -60,6 +67,6 @@ fun HappyBirthdayCardPreview() {
         // my ui components wiil be here
         // GreetingText(greeting = "connichiwa Maissen Belgacem the greatest DevOps engineer ever")
 
-        GreetingImage(message = "Happy birthday to myself", from = "Maissen Belgacem")
+        GreetingImage(message = "Happy birthday to myself", from = "Maissen Belgacem", modifier = Modifier)
     }
 }
