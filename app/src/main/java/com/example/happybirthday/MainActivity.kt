@@ -67,6 +67,12 @@ fun HappyBirthdayCardPreview() {
         // my ui components wiil be here
         // GreetingText(greeting = "connichiwa Maissen Belgacem the greatest DevOps engineer ever")
 
-        GreetingImage(message = "Happy birthday to myself", from = "Maissen Belgacem", modifier = Modifier)
+        Surface (
+            modifier = Modifier.fillMaxSize(),
+            color = MaterialTheme.colorScheme.background
+        ) {
+            GreetingImage(message = "Happy birthday to myself", from = "Maissen Belgacem", modifier = Modifier)
+        }
+
     }
 }
