@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -69,63 +70,62 @@ fun GreetingImage(modifier: Modifier) {
 @Composable
 fun HappyBirthdayCardPreview() {
     HappyBirthdayTheme {
-        // my ui components wiil be here
-        // GreetingText(greeting = "connichiwa Maissen Belgacem the greatest DevOps engineer ever")
-
-        Surface (
+        Surface(
             modifier = Modifier.fillMaxSize(),
             color = MaterialTheme.colorScheme.background
         ) {
-
-            Column (
-                horizontalAlignment = Alignment.CenterHorizontally,
+            Column(
                 modifier = Modifier.fillMaxHeight(),
                 verticalArrangement = Arrangement.Center
-            )
-            {
-                Column (
+            ) {
+
+                // header container
+                Column(
                     horizontalAlignment = Alignment.CenterHorizontally,
-                    modifier = Modifier.padding(bottom = 50.dp)
+                    modifier = Modifier.padding(bottom = 50.dp).fillMaxWidth()
                 ) {
                     GreetingImage(modifier = Modifier)
+
+                    // name
                     Text(
                         text = "Maissen Belgacem",
-                        fontSize = 15.sp,
-                        lineHeight = 60.sp,
+                        fontSize = 24.sp,
+                        lineHeight = 28.sp,
                         textAlign = TextAlign.Center
                     )
+
+                    // titile
                     Text(
-                        text = "DevOps & Cloud extraordinate",
-                        fontSize = 10.sp,
-                        lineHeight = 60.sp,
+                        text = "DevOps & Cloud Extraordinaire",
+                        fontSize = 16.sp,
+                        lineHeight = 22.sp,
                         textAlign = TextAlign.Center
                     )
                 }
 
-                Column (
-                    horizontalAlignment = Alignment.CenterHorizontally
-                ) {
+                // description container
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    // phone
                     Text(
                         text = "+216 12345678",
-                        fontSize = 50.sp,
-                        lineHeight = 60.sp,
-                        textAlign = TextAlign.Center
+                        fontSize = 20.sp,
+                        lineHeight = 26.sp,
+                        textAlign = TextAlign.Left
                     )
+                    // social
                     Text(
                         text = "@AndroidDev",
-                        fontSize = 50.sp,
-                        lineHeight = 60.sp,
-                        textAlign = TextAlign.Center
+                        fontSize = 20.sp,
+                        lineHeight = 26.sp,
                     )
+                    // email
                     Text(
                         text = "maissen.developer500@gmail.com",
-                        fontSize = 50.sp,
-                        lineHeight = 60.sp,
-                        textAlign = TextAlign.Center
+                        fontSize = 18.sp,
+                        lineHeight = 24.sp,
                     )
                 }
             }
         }
-
     }
 }
