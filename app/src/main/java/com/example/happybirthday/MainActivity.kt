@@ -80,7 +80,7 @@ fun HappyBirthdayCardPreview() {
             Column (
                 horizontalAlignment = Alignment.CenterHorizontally,
                 modifier = Modifier.fillMaxHeight(),
-                // verticalArrangement = Alignment.Center
+                verticalArrangement = Arrangement.Center
             )
             {
                 Column (
