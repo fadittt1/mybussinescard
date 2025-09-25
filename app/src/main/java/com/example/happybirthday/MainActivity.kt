@@ -43,7 +43,7 @@ fun GreetingText(modifier: Modifier = Modifier, greeting: String) {
 
 
 @Composable
-fun GreetingImage(message: String, from: String, modifier: Modifier) {
+fun GreetingImage(message: String, from: String) {
     val image = painterResource(R.drawable.detective_conan_sticker)
 
     Image(
@@ -58,6 +58,8 @@ fun GreetingImage(message: String, from: String, modifier: Modifier) {
 fun HappyBirthdayCardPreview() {
     HappyBirthdayTheme {
         // my ui components wiil be here
-        GreetingText(greeting = "connichiwa Maissen Belgacem the greatest DevOps engineer ever")
+        // GreetingText(greeting = "connichiwa Maissen Belgacem the greatest DevOps engineer ever")
+
+        GreetingImage(message = "Happy birthday to myself", from = "Maissen Belgacem")
     }
 }
